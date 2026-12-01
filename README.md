@@ -15,7 +15,7 @@
 
 ![GitHub](https://img.shields.io/badge/GitHub-000000.svg?style=for-the-badge&logo=GitHub)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-**MySQL and Sakila Database**
+**Sakila Database**
 
 [Back to the top](#table-of-contents)
 
