@@ -49,9 +49,29 @@ This exercise designed a retail database for countries, stores, employees, categ
 - Applied nullability, uniqueness, unsigned, and default-value requirements.
 - Learned to avoid storing values that can be derived from other data.
 
-**Screenshot of Output:**
+**Screenshots of Tables:**
 
-_Add a schema or console output image in the `assets` folder._
+<img src="assets/country.png" alt="Country Table" width="500">
+
+<img src="assets/store.png" alt="Store Table" width="500">
+
+<img src="assets/employee.png" alt="Employee Table" width="500">
+
+<img src="assets/category.png" alt="Category Table" width="500">
+
+<img src="assets/gender.png" alt="Gender Table" width="500">
+
+<img src="assets/color.png" alt="Color Table" width="500">
+
+<img src="assets/size.png" alt="Size Table" width="500">
+
+<img src="assets/item.png" alt="Item Table" width="500">
+
+<img src="assets/customer.png" alt="Customer Table" width="500">
+
+<img src="assets/transaction.png" alt="Transaction Table" width="500">
+
+<img src="assets/transaction_item.png" alt="Transaction_Item Table" width="500">
 
 [Back to the top](#table-of-contents)
 
@@ -80,7 +100,11 @@ This query generated a user ID for each Sakila customer by combining the first t
 
 **Screenshot of Output:**
 
-_Add the query output image in the `assets` folder._
+<img src="assets/Query1.png" alt="Query 1" width="500">
+
+<img src="assets/Query1a.png" alt="Query 1a" width="500">
+
+<img src="assets/Query1b.png" alt="Query 1b" width="500">
 
 [Back to the top](#table-of-contents)
 
@@ -107,7 +131,7 @@ This query displayed the required rental information, sorted by rental date. It 
 
 **Screenshot of Output:**
 
-_Add the query output image in the `assets` folder._
+<img src="assets/Query2.png" alt="Query 2" width="500">
 
 [Back to the top](#table-of-contents)
 
@@ -137,7 +161,11 @@ This query found due dates for rentals that had not been returned. It joined the
 
 **Screenshot of Output:**
 
-_Add the query output image in the `assets` folder._
+<img src="assets/Query3.png" alt="Query 3" width="500">
+
+<img src="assets/Query3a.png" alt="Query 3a" width="500">
+
+<img src="assets/Query3b.png" alt="Query 3b" width="500">
 
 [Back to the top](#table-of-contents)
 
