@@ -100,8 +100,6 @@ This query generated a user ID for each Sakila customer by combining the first t
 
 **Screenshot of Output:**
 
-<img src="assets/Query1.png" alt="Query 1" width="500">
-
 <img src="assets/Query1a.png" alt="Query 1a" width="500">
 
 <img src="assets/Query1b.png" alt="Query 1b" width="500">
