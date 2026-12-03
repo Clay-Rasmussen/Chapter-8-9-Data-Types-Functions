@@ -100,9 +100,9 @@ This query generated a user ID for each Sakila customer by combining the first t
 
 **Screenshot of Output:**
 
-<img src="assets/Query1a.png" alt="Query 1a" width="500">
+<img src="assets/Query1A.png" alt="Query1A" width="500">
 
-<img src="assets/Query1b.png" alt="Query 1b" width="500">
+<img src="assets/Query1B.png" alt="Query1B" width="500">
 
 [Back to the top](#table-of-contents)
 
@@ -158,8 +158,6 @@ This query found due dates for rentals that had not been returned. It joined the
 - Practiced using a subquery to filter on a calculated column.
 
 **Screenshot of Output:**
-
-<img src="assets/Query3.png" alt="Query 3" width="500">
 
 <img src="assets/Query3a.png" alt="Query 3a" width="500">
 
