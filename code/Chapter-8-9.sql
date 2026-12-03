@@ -7,7 +7,7 @@ GitHub: https://github.com/Clay-Rasmussen/Chapter-8-9-Data-Types-Functions
 
 /*
 Clay Rasmussen
-Query 1: Write a query that generates a new userid and email for all of it’s customers by using a subquery as a inline view (temp table).
+Query 1a: First get the following query working that will generate a new userid for all customers. How to generate userid:
 */
 SELECT 
     customer_id,
@@ -32,3 +32,37 @@ FROM (
         LOWER(CONCAT(LEFT(first_name, 2), '_', LEFT(last_name, 5), customer_id)) AS userid
     FROM customer
 ) AS customer_with_userid;
+
+/*
+Clay Rasmussen
+Query 2: Write a query the displays the following rental information sorted by the rental date. Required functions: QUARTER, WEEK, TIME_FORMAT.
+*/
+SELECT 
+    rental_id,
+    rental_date,
+    QUARTER(rental_date) AS rental_quarter,
+    WEEK(rental_date) AS rental_week,
+    TIME_FORMAT(rental_date, '%h:%i %p') AS rental_time,
+    customer_id,
+    return_date
+FROM rental
+ORDER BY rental_date;
+
+/*
+Clay Rasmussen
+3A: First get the subquery working that displays the following rental information. NOTE: that the rental duration is in the film table but to get to it you
+must join the following tables: rental, inventory, and film. ALSO, filter to ONLY display rentals that have NOT been returned.
+*/
+SELECT 
+    r.rental_id,
+    r.customer_id,
+    r.rental_date,
+    f.rental_duration,
+    DATE_ADD(r.rental_date, INTERVAL f.rental_duration DAY) AS due_date,
+    DAYOFWEEK(DATE_ADD(r.rental_date, INTERVAL f.rental_duration DAY)) AS due_date_dow
+FROM rental r
+JOIN inventory i 
+    ON r.inventory_id = i.inventory_id
+JOIN film f 
+    ON i.film_id = f.film_id
+WHERE r.return_date IS NULL;
